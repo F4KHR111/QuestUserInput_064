@@ -42,4 +42,10 @@ fun FormDataDiri(modifier: Modifier = Modifier
     var jenis by remember { mutableStateOf("") }
 
     val gender: List<String> = listOf("laki-laki", "perempuan")
+
+    Column (
+        
+    ){
+
+    }
 }
